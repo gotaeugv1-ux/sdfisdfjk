@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정세현의 몰래 댄스</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="room">
+  <div id="board">국어 시간<small>오후 2시</small></div>
+
+  <div id="teacher" class="person" aria-label="여자 선생님">
+    <div class="hair"></div><div class="face">• •</div><div class="body"></div>
+    <span>선생님</span>
+  </div>
+
+  <div id="student" class="person" aria-label="정세현">
+    <div class="arm left"></div><div class="arm right"></div>
+    <div class="hair"></div><div class="face">• •</div><div class="body"></div>
+    <span>정세현</span>
+  </div>
+
+  <div id="talk" aria-live="polite">
+    <p id="line">선생님이 칠판에 글씨를 쓰신다. 정세현은 몸이 근질근질하다.</p>
+    <div id="moves" hidden>
+      <button data-move="shoulder">어깨춤</button>
+      <button data-move="wave">팔 흔들기</button>
+      <button data-move="spin">빙글 돌기</button>
+    </div>
+    <button id="start">시작</button>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
